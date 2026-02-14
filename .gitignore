@@ -1,0 +1,4 @@
+.DS_Store
+keys/*.pem
+config/dev.toml
+config/prod.toml
