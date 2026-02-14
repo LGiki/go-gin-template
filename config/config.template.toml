@@ -1,0 +1,19 @@
+DatabaseDSN = "host=localhost user=postgres password=development dbname=go_gin_template port=5432 sslmode=disable TimeZone=Asia/Shanghai"
+TablePrefix = "public."
+EnableLog = true
+EnableSQLLog = true
+LogFileFolder = "runtime/logs"
+
+[Server]
+ApiRunMode = "debug"
+ApiPort = 8000
+ApiReadTimeout = 60
+ApiWriteTimeout = 60
+CorsAllowOrigins = ["http://127.0.0.1:3000", "http://localhost:3000"]
+CorsAllowMethods = ["OPTIONS", "GET", "POST", "DELETE", "PUT", "PATCH", "HEAD"]
+JwtPrivateKeyFilePath = "keys/private.pem"
+JwtPublicKeyFilePath = "keys/public.pem"
+
+[App]
+DefaultPageSize = 20
+MaxPageSize = 100
